@@ -1,0 +1,24 @@
+ALTER TABLE Students DROP COLUMN Age;
+ALTER TABLE Students ADD DateOfBirth DATE DEFAULT NULL;
+
+UPDATE Students SET DateOfBirth = '1990-03-15' WHERE StudentID = 1;
+UPDATE Students SET DateOfBirth = '1985-07-22' WHERE StudentID = 2;
+UPDATE Students SET DateOfBirth = '2000-12-05' WHERE StudentID = 3;
+UPDATE Students SET DateOfBirth = '1998-01-30' WHERE StudentID = 4;
+UPDATE Students SET DateOfBirth = '1992-06-10' WHERE StudentID = 5;
+UPDATE Students SET DateOfBirth = '1989-09-18' WHERE StudentID = 6;
+UPDATE Students SET DateOfBirth = '1995-11-25' WHERE StudentID = 7;
+UPDATE Students SET DateOfBirth = '2001-04-02' WHERE StudentID = 8;
+UPDATE Students SET DateOfBirth = '1997-08-14' WHERE StudentID = 9;
+UPDATE Students SET DateOfBirth = '1993-02-27' WHERE StudentID = 10;
+UPDATE Students SET DateOfBirth = '1988-10-09' WHERE StudentID = 11;
+UPDATE Students SET DateOfBirth = '1999-05-19' WHERE StudentID = 12;
+UPDATE Students SET DateOfBirth = '1991-12-31' WHERE StudentID = 13;
+UPDATE Students SET DateOfBirth = '1994-07-07' WHERE StudentID = 14;
+UPDATE Students SET DateOfBirth = '2002-03-11' WHERE StudentID = 15;
+UPDATE Students SET DateOfBirth = '1996-09-23' WHERE StudentID = 16;
+UPDATE Students SET DateOfBirth = '1987-11-03' WHERE StudentID = 17;
+UPDATE Students SET DateOfBirth = '1990-04-28' WHERE StudentID = 18;
+UPDATE Students SET DateOfBirth = '1998-06-15' WHERE StudentID = 19;
+UPDATE Students SET DateOfBirth = '2000-01-01' WHERE StudentID = 20;
+UPDATE Students SET DateOfBirth = '2000-01-01' WHERE StudentID = 21;
